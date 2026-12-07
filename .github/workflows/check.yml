@@ -1,0 +1,33 @@
+name: 検査
+
+# push と PR のたびに回す。README（日英）の著作の節が works.json から組んだものと同じこと、
+# 著作が国立国会図書館の全国書誌（電子書籍編）に載ったものだけであること、
+# cpsbvbng26-dotcom の catalog.json と DOI が同じことを verification/check.js が確かめ、壊して落ちることも確かめる。
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: 著作目録・根拠・生成物・壊して確かめる
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: writings
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: cpsbvbng26-dotcom/cpsbvbng26-dotcom
+          path: cpsbvbng26-dotcom
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - run: node writings/verification/check.js

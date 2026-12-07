@@ -1,0 +1,42 @@
+{
+  "_": [
+    "国立国会図書館の全国書誌（電子書籍編）に載った著作だけを並べる。ほかの稿・プレプリント・ソフトウェアは載せない。",
+    "題・版・刊行・識別子は、国立国会図書館サーチの書誌の書き方のまま写す。2026-12-07 に、国立国会図書館サーチの OpenSearch と SRU で読んだ。",
+    "catalogId は、cpsbvbng26-dotcom の catalog.json の作品の id。verification/check.js が、DOI がそこと同じかを見る。",
+    "README.md と README.en.md の著作の表と篇数は、node build.js がここから作る。表を手で直さない。"
+  ],
+  "readAt": "2026-12-07",
+  "nationalBibliography": "全国書誌（電子書籍編）の 2026-11-24 提供分",
+  "works": [
+    {
+      "catalogId": "celibate-individual",
+      "title": "The nobility and exemplarity of the celibate individual : an antinatalist and ascetic reconsideration of autonomy and quality of life",
+      "edition": "Revised version",
+      "issued": "2026-08-22",
+      "publisher": "Takuya Nemoto",
+      "ndl": "info:ndljp/pid/15017937",
+      "ndlSearch": "https://ndlsearch.ndl.go.jp/books/R100000039-I15017937",
+      "doi": "10.5281/zenodo.22058254"
+    },
+    {
+      "catalogId": "imperial-selfhood",
+      "title": "Manifesto of imperial selfhood : the age of personal imperialism and its spiritual existence",
+      "edition": "Revised and expanded edition",
+      "issued": "2026-08",
+      "publisher": "Takuya Nemoto",
+      "ndl": "info:ndljp/pid/15017938",
+      "ndlSearch": "https://ndlsearch.ndl.go.jp/books/R100000039-I15017938",
+      "doi": "10.5281/zenodo.22057583"
+    },
+    {
+      "catalogId": "naval-gazette-otani-tsune",
+      "title": "A naval gazette entry for lieutenant Otani Tsune (大谷恒) : a note on the investiture list of 11 September 1943 in the naval gazette (internal circulation only)",
+      "edition": "Extra Edition",
+      "issued": "2026-08",
+      "publisher": "Takuya Nemoto",
+      "ndl": "info:ndljp/pid/15017939",
+      "ndlSearch": "https://ndlsearch.ndl.go.jp/books/R100000039-I15017939",
+      "doi": "10.5281/zenodo.22055709"
+    }
+  ]
+}
