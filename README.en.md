@@ -5,6 +5,7 @@ Type: Record · Status: Running
 Takuya Nemoto is a writer.
 
 The works listed here are only those in the Japanese National Bibliography (electronic books), compiled by the National Diet Library.
+Each is a paper that the author deposited at Zenodo, and the National Diet Library collected it from the Zenodo record under its system for collecting online materials (e-deposit). None went through a publisher, and none has been peer-reviewed.
 Other papers, preprints and software are not listed here.
 They are in the [catalogue](https://cpsbvbng26-dotcom.vercel.app/catalog.en.html).
 
